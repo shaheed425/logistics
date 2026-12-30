@@ -92,7 +92,7 @@ function ClientCell({
             src={client.logo}
             alt={client.name}
             loading="lazy"
-            className={`w-auto object-contain transition-transform duration-200 group-hover:scale-105 ${
+            className={`w-auto object-contain mix-blend-multiply transition-transform duration-200 group-hover:scale-105 ${
               client.sizeClass ?? "max-h-12 sm:max-h-14 max-w-[160px]"
             }`}
           />

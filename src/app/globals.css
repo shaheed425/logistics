@@ -1,7 +1,6 @@
 @import "tailwindcss";
 
 :root {
-  color-scheme: light only;
   --background: #ffffff;
   --foreground: #171b20;
   --brand-gold: #e4c85d;
@@ -11,7 +10,6 @@
 }
 
 html {
-  color-scheme: light only;
   scroll-behavior: smooth;
   overflow-x: clip;
 }
