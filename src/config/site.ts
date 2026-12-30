@@ -6,10 +6,11 @@ export const siteConfig = {
     short: "MAM",
   },
   contact: {
-    phoneDisplay: "0566111484",
-    phoneInternational: "+966 566 111 484",
+    phoneDisplay: "+966 566111484",
+    phoneInternational: "+966 566111484",
     phoneHref: "tel:+966566111484",
     email: "Jafar.sadique@mam-transport.com",
+    emailDisplay: "info@mam-transport.com",
     emailHref: "mailto:Jafar.sadique@mam-transport.com",
     // Update this configurable WhatsApp number (international format without + or spaces)
     whatsappNumber: "966566111484",

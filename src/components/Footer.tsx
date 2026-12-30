@@ -95,8 +95,7 @@ export function Footer() {
                   dir="ltr"
                   className="hover:text-white transition-colors font-medium"
                 >
-                  {siteConfig.contact.phoneDisplay} (
-                  {siteConfig.contact.phoneInternational})
+                  {siteConfig.contact.phoneInternational}
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
@@ -105,7 +104,7 @@ export function Footer() {
                   href={siteConfig.contact.emailHref}
                   className="hover:text-white transition-colors font-medium break-all"
                 >
-                  {siteConfig.contact.email}
+                  {siteConfig.contact.emailDisplay}
                 </a>
               </li>
             </ul>

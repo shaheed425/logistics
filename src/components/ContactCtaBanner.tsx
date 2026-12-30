@@ -48,7 +48,7 @@ export function ContactCtaBanner() {
                 href={siteConfig.contact.emailHref}
                 className="hover:text-[#E4C85D] transition-colors font-medium"
               >
-                {siteConfig.contact.email}
+                {siteConfig.contact.emailDisplay}
               </a>
             </div>
           </div>

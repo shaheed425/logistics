@@ -8,9 +8,9 @@ interface ClientEntry {
 
 const topRowsClients: ClientEntry[] = [
   { name: "STARLINKS Logistics", logo: "/images/clients/starlinks.webp" },
-  { name: "NASHAR Trading Company" },
+  { name: "NASHAR Trading Company", logo: "/images/clients/nashar.webp" },
   { name: "MOSANADA Logistics", logo: "/images/clients/mosanada.webp" },
-  { name: "HungerStation" },
+  { name: "HungerStation", logo: "/images/clients/hungerstation.webp" },
   { name: "Amazon", logo: "/images/clients/amazon.webp" },
   { name: "ABER Transportation Company", logo: "/images/clients/aber.webp" },
   { name: "BINZAGAR Co. Ltd.", logo: "/images/clients/binzagar.webp" },
