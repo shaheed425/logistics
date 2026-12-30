@@ -19,9 +19,9 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
-import { clientsList } from "@/i18n/translations";
 import { ContactCtaBanner } from "@/components/ContactCtaBanner";
 import { BrandedImage } from "@/components/BrandedImage";
+import { ClientsGrid } from "@/components/ClientsGrid";
 
 const valueIcons = [
   Users,
@@ -317,32 +317,7 @@ export function AboutClient() {
             <p className="text-base text-[#646B75]">{t.clients.subtitle}</p>
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
-            {clientsList.map((client) => (
-              <div
-                key={client}
-                dir="ltr"
-                className="flex min-h-[54px] sm:min-h-[60px] items-center justify-start gap-2 sm:gap-3 rounded-xl border border-slate-200 bg-white px-3 py-3 sm:px-4 sm:py-3.5 text-left shadow-xs transition-all hover:border-[#E4C85D] hover:shadow-md min-w-0"
-              >
-                <svg
-                  width="18"
-                  height="18"
-                  viewBox="0 0 64 64"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  aria-hidden="true"
-                  className="h-4 w-4 sm:h-4.5 sm:w-4.5 shrink-0"
-                >
-                  <path d="M16 10H54V48H34V39H45V19H25V31H16V10Z" fill="#E4C85D" />
-                  <path d="M6 54L38 25L40 27L22 54H6Z" fill="#90959D" />
-                  <path d="M24 54L39 29L41 30L31 54H24Z" fill="#6E747D" />
-                </svg>
-                <span className="text-[11px] sm:text-[13px] font-bold tracking-wide text-[#171B20] truncate">
-                  {client}
-                </span>
-              </div>
-            ))}
-          </div>
+          <ClientsGrid />
         </div>
       </section>
 
