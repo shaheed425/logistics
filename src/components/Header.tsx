@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, Globe, ArrowUpRight } from "lucide-react";
+import { Menu, X, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { BrandLogo } from "@/components/BrandLogo";
 import { useLanguage } from "@/context/LanguageContext";
@@ -78,17 +78,34 @@ export function Header() {
         </nav>
 
         {/* Desktop Actions */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden md:flex items-center gap-3 shrink-0">
           <button
             type="button"
             onClick={toggleLang}
+            dir="ltr"
             aria-label={
               lang === "en" ? "Switch to Arabic" : "Switch to English"
             }
-            className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-[#F5F6F8] px-3.5 py-2 text-xs font-semibold text-[#171B20] transition-colors hover:border-[#E4C85D] hover:bg-white cursor-pointer"
+            className="inline-flex items-center rounded-full border border-slate-200 bg-[#F5F6F8] p-0.5 text-xs font-bold cursor-pointer"
           >
-            <Globe className="h-3.5 w-3.5 text-[#171B20]" />
-            <span>{t.nav.switchLang}</span>
+            <span
+              className={`rounded-full px-2.5 py-1 transition-colors ${
+                lang === "en"
+                  ? "bg-[#171B20] text-[#E4C85D]"
+                  : "text-[#646B75] hover:text-[#171B20]"
+              }`}
+            >
+              EN
+            </span>
+            <span
+              className={`rounded-full px-2.5 py-1 transition-colors ${
+                lang === "ar"
+                  ? "bg-[#171B20] text-[#E4C85D]"
+                  : "text-[#646B75] hover:text-[#171B20]"
+              }`}
+            >
+              عربي
+            </span>
           </button>
 
           <button
@@ -102,17 +119,34 @@ export function Header() {
         </div>
 
         {/* Mobile Controls */}
-        <div className="flex md:hidden items-center gap-2 shrink-0">
+        <div className="flex md:hidden items-center gap-1.5 shrink-0">
           <button
             type="button"
             onClick={toggleLang}
+            dir="ltr"
             aria-label={
               lang === "en" ? "Switch to Arabic" : "Switch to English"
             }
-            className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-[#F5F6F8] px-3 py-1.5 text-xs font-semibold text-[#171B20]"
+            className="inline-flex items-center rounded-full border border-slate-200 bg-[#F5F6F8] p-0.5 text-[10px] font-bold"
           >
-            <Globe className="h-3.5 w-3.5" />
-            <span>{t.nav.switchLang}</span>
+            <span
+              className={`rounded-full px-2 py-1 transition-colors ${
+                lang === "en"
+                  ? "bg-[#171B20] text-[#E4C85D]"
+                  : "text-[#646B75]"
+              }`}
+            >
+              EN
+            </span>
+            <span
+              className={`rounded-full px-2 py-1 transition-colors ${
+                lang === "ar"
+                  ? "bg-[#171B20] text-[#E4C85D]"
+                  : "text-[#646B75]"
+              }`}
+            >
+              عربي
+            </span>
           </button>
 
           <button

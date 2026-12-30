@@ -22,7 +22,7 @@ export function BrandLogo({
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
-        className="h-9 w-9 sm:h-11 sm:w-11 shrink-0"
+        className="h-8 w-8 sm:h-11 sm:w-11 shrink-0"
       >
         {/* Golden architectural square frame */}
         <path
@@ -43,12 +43,12 @@ export function BrandLogo({
       {!compact && (
         <div className="flex flex-col leading-tight text-left min-w-0">
           <span
-            className={`text-xs sm:text-[15px] font-bold tracking-tight truncate ${titleColor}`}
+            className={`text-[11px] sm:text-[15px] font-bold tracking-tight truncate ${titleColor}`}
           >
             مؤسسة معالم المدن للنقليات
           </span>
           <span
-            className={`text-[9px] sm:text-xs font-semibold tracking-wide uppercase truncate ${subColor}`}
+            className={`text-[8.5px] sm:text-xs font-semibold tracking-wide uppercase truncate ${subColor}`}
           >
             Maealim Al-Mudun For Transportation
           </span>

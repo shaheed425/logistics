@@ -78,7 +78,35 @@ export function HomeClient() {
               </motion.div>
             </AnimatePresence>
 
-            {/* Hero image */}
+            {/* Company Logo Corner Stamp */}
+            <div
+              aria-hidden="true"
+              dir="ltr"
+              className={`pointer-events-none absolute top-4 lg:top-6 ${
+                dir === "rtl" ? "left-4 lg:left-8" : "right-4 lg:right-8"
+              } z-20 inline-flex items-center gap-2.5 rounded-xl bg-[#171B20]/80 px-3 py-2 backdrop-blur-md border border-white/15 shadow-lg`}
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 64 64"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                className="shrink-0"
+              >
+                <path d="M16 10H54V48H34V39H45V19H25V31H16V10Z" fill="#E4C85D" />
+                <path d="M6 54L38 25L40 27L22 54H6Z" fill="#90959D" />
+                <path d="M24 54L39 29L41 30L31 54H24Z" fill="#C4C8CE" />
+              </svg>
+              <div className="flex flex-col leading-none">
+                <span className="text-[11px] font-bold text-white tracking-tight">
+                  مؤسسة معالم المدن
+                </span>
+                <span className="mt-0.5 text-[9px] font-semibold text-[#E4C85D] tracking-wider uppercase">
+                  MAM Logistics
+                </span>
+              </div>
+            </div>
           </div>
 
           {/* Continuous Diagonal White Backdrop (Desktop only) */}
@@ -194,7 +222,7 @@ export function HomeClient() {
                 initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.24 }}
-                className="pt-2 [@media(max-height:720px)]:pt-1 flex flex-wrap items-center gap-2.5 sm:gap-3 lg:gap-6 pe-12 lg:pe-0"
+                className="pt-2 [@media(max-height:720px)]:pt-1 flex flex-wrap items-center gap-2.5 sm:gap-3 lg:gap-6 pr-14 lg:pr-0"
               >
                 <Link
                   href="/services"
@@ -222,7 +250,7 @@ export function HomeClient() {
 
         {/* Bottom 3-Tab Service Navigation (Dark strip on mobile, Light/Charcoal on desktop) */}
         <div className="relative z-30 grid grid-cols-3 border-t border-white/10 lg:border-slate-200 bg-[#171B20] lg:bg-white">
-          {slides.map((slide, idx) => {
+          {slides.slice(0, 3).map((slide, idx) => {
             const isActive = idx === activeSlide;
             const TabIcon =
               idx === 0 ? Truck : idx === 1 ? ShieldCheck : Warehouse;

@@ -58,6 +58,13 @@ export const translations = {
           image: "/images/hero-warehouse.webp",
           alt: "Modern high-bay logistics and distribution warehouse in Saudi Arabia",
         },
+        {
+          id: "vision2030",
+          label: "Saudi Vision 2030",
+          caption: "Supporting Saudi Arabia’s Growing Supply Chain & Logistics Hub",
+          image: "/images/hero-vision2030.webp",
+          alt: "Riyadh skyline and Saudi Vision 2030",
+        },
       ],
     },
     overview: {
@@ -561,6 +568,13 @@ export const translations = {
           caption: "حلول تخزين آمنة وإدارة مخزون وتوزيع منظم",
           image: "/images/hero-warehouse.webp",
           alt: "مستودع لوجستي حديث في المملكة العربية السعودية",
+        },
+        {
+          id: "vision2030",
+          label: "رؤية السعودية 2030",
+          caption: "دعم قطاع النقل والخدمات اللوجستية في المملكة",
+          image: "/images/hero-vision2030.webp",
+          alt: "أفق الرياض ورؤية السعودية 2030",
         },
       ],
     },

@@ -38,7 +38,7 @@ function ClientCell({
 }) {
   return (
     <div
-      className={`group flex flex-col items-center justify-center bg-white px-4 py-5 sm:px-6 sm:py-7 min-h-[100px] sm:min-h-[124px] transition-colors hover:bg-[#FAFBFD] ${className}`}
+      className={`group flex flex-col items-center justify-center bg-white px-4 py-5 sm:px-6 sm:py-7 min-h-[112px] sm:min-h-[136px] transition-colors hover:bg-[#FAFBFD] ${className}`}
     >
       {client.logo ? (
         <>
@@ -48,18 +48,18 @@ function ClientCell({
             loading="lazy"
             className={`w-auto object-contain transition-transform duration-200 group-hover:scale-105 ${
               client.showCaption
-                ? "max-h-11 sm:max-h-14"
-                : "max-h-14 sm:max-h-16"
+                ? "h-14 sm:h-16 max-w-[160px] sm:max-w-[200px]"
+                : "h-16 sm:h-20 max-w-[165px] sm:max-w-[220px]"
             }`}
           />
           {client.showCaption && (
-            <span className="mt-2 text-[11px] sm:text-xs font-bold tracking-wide text-[#4B5563] text-center">
+            <span className="mt-2 text-xs sm:text-sm font-bold tracking-wide text-[#4B5563] text-center">
               {client.name}
             </span>
           )}
         </>
       ) : (
-        <span className="text-sm sm:text-base font-extrabold tracking-tight text-[#171B20] text-center leading-snug">
+        <span className="text-base sm:text-lg font-extrabold tracking-tight text-[#171B20] text-center leading-snug">
           {client.name}
         </span>
       )}
