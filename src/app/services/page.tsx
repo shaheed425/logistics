@@ -13,6 +13,22 @@ export const metadata: Metadata = {
     description:
       "End-to-end transportation, dedicated fleet solutions, and warehousing services across Saudi Arabia.",
     url: "/services",
+    images: [
+      {
+        url: "/images/og-logo.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "Maealim Al-Mudun Logistics & Transportation",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Services & Fleet Specifications | Maealim Al-Mudun",
+    description:
+      "End-to-end transportation, dedicated fleet solutions, and warehousing services across Saudi Arabia.",
+    images: ["/images/og-logo.png"],
   },
 };
 
