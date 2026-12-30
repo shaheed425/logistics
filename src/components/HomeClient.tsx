@@ -15,7 +15,6 @@ import {
   Clock,
   Truck,
   TrendingUp,
-  Building2,
   Warehouse,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
@@ -79,28 +78,7 @@ export function HomeClient() {
               </motion.div>
             </AnimatePresence>
 
-            {/* 40+ FLEET Statistic (Top-start on mobile, Top-end on desktop) */}
-            <div
-              className={`absolute top-5 lg:top-7 ${dir === "rtl"
-                ? "right-5 lg:right-auto lg:left-10"
-                : "left-5 lg:left-auto lg:right-10"
-                } z-20 flex items-center gap-3`}
-            >
-              <div className="h-10 lg:h-12 w-[2px] bg-[#E4C85D] shadow-sm" />
-              <div className="leading-none">
-                <div className="text-3xl lg:text-4xl font-extrabold text-white lg:text-[#E4C85D] drop-shadow-[0_1px_3px_rgba(0,0,0,0.55)]">
-                  {t.overview.statNumber}
-                </div>
-                <div className="mt-1 text-[10px] lg:text-[11px] font-bold tracking-[0.18em] uppercase text-white/90 lg:text-white drop-shadow-[0_1px_3px_rgba(0,0,0,0.65)]">
-                  <span className="lg:hidden">
-                    {dir === "rtl" ? "شاحنة مملوكة" : "OWNED VEHICLES"}
-                  </span>
-                  <span className="hidden lg:inline">
-                    {dir === "rtl" ? "الأسطول" : "FLEET"}
-                  </span>
-                </div>
-              </div>
-            </div>
+            {/* Hero image */}
           </div>
 
           {/* Continuous Diagonal White Backdrop (Desktop only) */}
@@ -354,18 +332,6 @@ export function HomeClient() {
                 containerClassName="relative overflow-hidden rounded-2xl border border-slate-200 shadow-xl"
                 className="w-full h-[360px] sm:h-[430px] object-cover"
               />
-              {/* Floating Fleet Stat Card */}
-              <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:start-6 rounded-2xl bg-[#171B20] p-6 text-white shadow-2xl border border-white/10 max-w-xs">
-                <div className="text-4xl font-extrabold text-[#E4C85D]">
-                  {t.overview.statNumber}
-                </div>
-                <div className="mt-1 text-sm font-bold text-white">
-                  {t.overview.statLabel}
-                </div>
-                <div className="mt-1 text-xs text-[#90959D]">
-                  {t.overview.statSub}
-                </div>
-              </div>
             </motion.div>
           </div>
         </div>
@@ -495,24 +461,25 @@ export function HomeClient() {
                 ))}
               </ul>
 
-              <div className="pt-4 flex flex-wrap gap-3.5">
+              <div className="pt-4 flex items-center gap-3">
                 <Link
                   href="/services#fleet-specs"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#E4C85D] px-6 py-3.5 text-sm font-bold text-[#171B20] transition-all hover:bg-[#ecd474]"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#E4C85D] px-5 py-3.5 text-xs sm:text-sm font-bold text-[#171B20] transition-all hover:bg-[#ecd474] whitespace-nowrap"
                 >
                   <span>{t.fleetHighlights.cta}</span>
                   <ArrowRight
-                    className={`h-4 w-4 ${dir === "rtl" ? "rotate-180" : ""}`}
+                    className={`h-4 w-4 shrink-0 ${dir === "rtl" ? "rotate-180" : ""}`}
                   />
                 </Link>
                 <a
                   href={getWhatsAppUrl(t.fleetHighlights.whatsappText)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-bold text-white transition-all hover:bg-[#25D366] hover:border-[#25D366]"
+                  aria-label="WhatsApp"
+                  title="WhatsApp"
+                  className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-white transition-all hover:bg-[#25D366] hover:border-[#25D366]"
                 >
-                  <WhatsAppIcon className="h-4 w-4" />
-                  <span>WhatsApp</span>
+                  <WhatsAppIcon className="h-5 w-5" />
                 </a>
               </div>
             </div>
@@ -605,15 +572,27 @@ export function HomeClient() {
             <p className="text-base text-[#646B75]">{t.clients.subtitle}</p>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
             {clientsList.map((client) => (
               <div
                 key={client}
                 dir="ltr"
-                className="flex min-h-[68px] items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-3.5 text-center shadow-xs transition-all hover:border-[#E4C85D] hover:shadow-md"
+                className="flex min-h-[54px] sm:min-h-[60px] items-center justify-start gap-2 sm:gap-3 rounded-xl border border-slate-200 bg-white px-3 py-3 sm:px-4 sm:py-3.5 text-left shadow-xs transition-all hover:border-[#E4C85D] hover:shadow-md min-w-0"
               >
-                <Building2 className="h-4 w-4 text-[#E4C85D] shrink-0" />
-                <span className="text-xs sm:text-sm font-bold tracking-wide text-[#171B20] leading-snug">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 64 64"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                  className="h-4 w-4 sm:h-4.5 sm:w-4.5 shrink-0"
+                >
+                  <path d="M16 10H54V48H34V39H45V19H25V31H16V10Z" fill="#E4C85D" />
+                  <path d="M6 54L38 25L40 27L22 54H6Z" fill="#90959D" />
+                  <path d="M24 54L39 29L41 30L31 54H24Z" fill="#6E747D" />
+                </svg>
+                <span className="text-[11px] sm:text-[13px] font-bold tracking-wide text-[#171B20] truncate">
                   {client}
                 </span>
               </div>

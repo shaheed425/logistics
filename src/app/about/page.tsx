@@ -4,7 +4,7 @@ import { AboutClient } from "@/components/AboutClient";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Maealim Al-Mudun Logistics & Transportation in Riyadh, Saudi Arabia—our vision, mission, core values, 40+ vehicle fleet, quality commitment, and future focus.",
+    "Learn about Maealim Al-Mudun Logistics & Transportation in Riyadh, Saudi Arabia—our vision, mission, core values, owned vehicle fleet, quality commitment, and future focus.",
   alternates: {
     canonical: "/about",
   },

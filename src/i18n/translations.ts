@@ -47,7 +47,7 @@ export const translations = {
         {
           id: "fleet",
           label: "Dedicated Vehicles & Fleet",
-          caption: "40+ Company-Owned Trucks, Trailers & Outsourced Carriers",
+          caption: "Company-Owned Trucks, Trailers & Outsourced Carriers",
           image: "/images/hero-fleet.webp",
           alt: "Maealim Al-Mudun commercial logistics fleet lined up at Riyadh depot",
         },
@@ -73,7 +73,7 @@ export const translations = {
         "Continuous technological improvements",
       ],
       cta: "Learn About Our Company",
-      statNumber: "40+",
+      statNumber: "KSA",
       statLabel: "Owned Trucks & Trailers",
       statSub: "Supported by flexible rental & outsourced carriers",
     },
@@ -141,7 +141,7 @@ export const translations = {
       description:
         "From agile city delivery units to heavy-duty intercity trailers, our fleet combines company-owned reliability with scalable outsourced capacity.",
       points: [
-        "40+ company-owned trucks and trailers",
+        "Company-owned trucks and trailers",
         "Multiple vehicle categories and sizes (Dyna, FSR, FTR, Trailers, Boom Trucks)",
         "Flexible rental and outsourced fleet options",
         "Customized transportation solutions for specialized cargo",
@@ -183,7 +183,7 @@ export const translations = {
         },
         {
           title: "Flexible Fleet Availability",
-          description: "40+ owned vehicles reinforced by reliable rental and outsourced carrier networks.",
+          description: "Company-owned vehicles reinforced by reliable rental and outsourced carrier networks.",
         },
         {
           title: "Continuous Improvement",
@@ -310,7 +310,7 @@ export const translations = {
         eyebrow: "Fleet Matrix",
         title: "Fleet Categories & Specifications",
         subtitle:
-          "Choose from our company-owned fleet of 40+ trucks and trailers plus outsourced capacity across every major vehicle class.",
+          "Choose from our company-owned fleet of trucks and trailers plus outsourced capacity across every major vehicle class.",
         colVehicle: "Vehicle Category",
         colTypes: "Available Configurations",
         colAction: "Enquiry",
@@ -423,15 +423,22 @@ export const translations = {
       },
       fleet: {
         eyebrow: "Fleet Capacity",
-        title: "40+ Company-Owned Trucks & Trailers",
+        title: "Company-Owned Trucks & Trailers",
         description:
-          "We operate a diverse fleet of more than 40 company-owned trucks and trailers—including Dyna, FSR, Lorry/FTR, heavy trailers, and boom trucks—supported by additional rental and outsourced carriers so we can scale rapidly to meet any client requirement.",
+          "We operate a diverse fleet of company-owned trucks and trailers—including Dyna, FSR, Lorry/FTR, heavy trailers, and boom trucks—supported by additional rental and outsourced carriers so we can scale rapidly to meet any client requirement.",
         highlights: [
-          "40+ owned trucks & trailers",
+          "Company-owned trucks & trailers",
           "Outsourced & rental carrier network",
           "Frozen, refrigerated, dry-box & open-type",
           "Flatbed, lowbed, curtain & boom trucks",
         ],
+      },
+      transportationSummary: {
+        eyebrow: "Service Scope",
+        title: "Our Transportation & Dedicated Vehicle Services",
+        description:
+          "Maealim Al-Mudun transportation services encompass contract solutions for customers of all sizes—tailored to your operational requirements with a strong focus on fast, punctual delivery across diverse vehicle types and sizes.",
+        cta: "Explore All Services",
       },
       commitment: {
         eyebrow: "Quality & Customer Commitment",
@@ -544,7 +551,7 @@ export const translations = {
         {
           id: "fleet",
           label: "المركبات المخصصة والأسطول",
-          caption: "أكثر من 40 شاحنة ومقطورة مملوكة بالإضافة إلى ناقلات متعاقدة",
+          caption: "شاحنات ومقطورات مملوكة بالإضافة إلى ناقلات متعاقدة",
           image: "/images/hero-fleet.webp",
           alt: "أسطول شاحنات مؤسسة معالم المدن في الرياض",
         },
@@ -570,7 +577,7 @@ export const translations = {
         "تطوير تقني مستمر للعمليات والمعدات",
       ],
       cta: "تعرّف على مؤسستنا",
-      statNumber: "+40",
+      statNumber: "المملكة",
       statLabel: "شاحنة ومقطورة مملوكة",
       statSub: "مدعومة بخيارات تأجير وأسطول مساند مرن",
     },
@@ -638,7 +645,7 @@ export const translations = {
       description:
         "من شاحنات التوزيع داخل المدن إلى المقطورات الثقيلة بين المناطق، يجمع أسطولنا بين موثوقية المركبات المملوكة ومرونة الأسطول المساند.",
       points: [
-        "أكثر من 40 شاحنة ومقطورة مملوكة للمؤسسة",
+        "شاحنات ومقطورات مملوكة للمؤسسة",
         "فئات وأحجام متعددة (دينا، FSR، FTR، تريلات، شاحنات بوم)",
         "خيارات مرنة للتأجير والناقلين المتعاقدين",
         "حلول نقل مخصصة للبضائع المتنوعة",
@@ -680,7 +687,7 @@ export const translations = {
         },
         {
           title: "مرونة توفر الأسطول",
-          description: "أكثر من 40 مركبة مملوكة مدعومة بشبكة تأجير وناقلين موثوقين.",
+          description: "مركبات مملوكة مدعومة بشبكة تأجير وناقلين موثوقين.",
         },
         {
           title: "التطوير المستمر",
@@ -806,7 +813,7 @@ export const translations = {
         eyebrow: "مصفوفة الأسطول",
         title: "فئات ومواصفات الأسطول",
         subtitle:
-          "اختر من بين أسطولنا المملوك الذي يضم أكثر من 40 شاحنة ومقطورة بالإضافة إلى القدرة المساندة عبر كافة الفئات.",
+          "اختر من بين أسطولنا المملوك من الشاحنات والمقطورات بالإضافة إلى القدرة المساندة عبر كافة الفئات.",
         colVehicle: "فئة المركبة",
         colTypes: "الأنواع المتوفرة",
         colAction: "استفسار",
@@ -919,15 +926,22 @@ export const translations = {
       },
       fleet: {
         eyebrow: "القدرة التشغيلية للأسطول",
-        title: "أكثر من 40 شاحنة ومقطورة مملوكة",
+        title: "شاحنات ومقطورات مملوكة",
         description:
-          "نمتلك أسطولاً متنوعاً يضم أكثر من 40 شاحنة ومقطورة مملوكة—تشمل دينا، FSR، لوري/FTR، تريلات ثقيلة، وشاحنات بوم—مدعومة بأسطول إضافي من الناقلين المتعاقدين ومركبات التأجير لتلبية كافة احتياجات العملاء.",
+          "نمتلك أسطولاً متنوعاً من الشاحنات والمقطورات—تشمل دينا، FSR، لوري/FTR، تريلات ثقيلة، وشاحنات بوم—مدعومة بأسطول إضافي من الناقلين المتعاقدين ومركبات التأجير لتلبية كافة احتياجات العملاء.",
         highlights: [
-          "أكثر من 40 شاحنة ومقطورة مملوكة",
+          "شاحنات ومقطورات مملوكة",
           "شبكة ناقلين وتأجير مساندة",
           "مجمد، مبرد، صندوق جاف، ومفتوح",
           "سطحات، لوبد، ستارة، وشاحنات بوم",
         ],
+      },
+      transportationSummary: {
+        eyebrow: "نطاق الخدمات",
+        title: "خدمات النقل والمركبات المخصصة",
+        description:
+          "تشمل خدمات النقل في مؤسسة معالم المدن عقود النقل للشركات بمختلف أحجامها، المصممة لتلبية متطلبات العملاء مع التركيز على سرعة التوصيل وتوفير مختلف أنواع وأحجام المركبات.",
+        cta: "استكشف جميع الخدمات",
       },
       commitment: {
         eyebrow: "الالتزام بالجودة والعملاء",
