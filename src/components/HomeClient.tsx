@@ -68,7 +68,11 @@ export function HomeClient() {
                 <img
                   src={currentSlide.image}
                   alt={currentSlide.alt}
-                  className="h-full w-full object-cover object-[68%_22%] sm:object-[65%_25%] lg:object-center"
+                  className={`h-full w-full object-cover ${
+                    currentSlide.id === "vision2030"
+                      ? "object-[50%_18%] lg:object-center"
+                      : "object-[68%_22%] sm:object-[65%_25%] lg:object-center"
+                  }`}
                 />
                 {/* Mobile gradient darkening toward the bottom for bottom-aligned text */}
                 <div
