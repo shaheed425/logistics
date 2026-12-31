@@ -42,7 +42,7 @@ export function Header() {
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-2 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="min-w-0 shrink focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E4C85D] rounded-md"
+          className="min-w-0 flex-1 md:flex-initial overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E4C85D] rounded-md"
           aria-label={t.nav.brandTitle}
         >
           <BrandLogo variant="light" />
@@ -78,7 +78,13 @@ export function Header() {
         </nav>
 
         {/* Desktop Actions */}
-        <div className="hidden md:flex items-center gap-3 shrink-0">
+        <div className="hidden md:flex items-center gap-4 shrink-0">
+          <img
+            src="/images/vision-2030.webp"
+            alt="Saudi Vision 2030"
+            className="hidden lg:block h-12 w-auto object-contain select-none"
+          />
+
           <button
             type="button"
             onClick={toggleLang}
@@ -120,6 +126,12 @@ export function Header() {
 
         {/* Mobile Controls */}
         <div className="flex md:hidden items-center gap-1.5 shrink-0">
+          <img
+            src="/images/vision-2030.webp"
+            alt="Saudi Vision 2030"
+            className="h-7 w-auto shrink-0 object-contain select-none"
+          />
+
           <button
             type="button"
             onClick={toggleLang}

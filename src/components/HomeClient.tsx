@@ -222,11 +222,11 @@ export function HomeClient() {
                 initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.24 }}
-                className="pt-2 [@media(max-height:720px)]:pt-1 flex flex-wrap items-center gap-2.5 sm:gap-3 lg:gap-6 pr-14 lg:pr-0"
+                className="pt-2 [@media(max-height:720px)]:pt-1 flex items-center gap-2.5 sm:gap-3 lg:gap-6"
               >
                 <Link
                   href="/services"
-                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#E4C85D] px-5 py-3 lg:px-6 lg:py-3.5 text-xs sm:text-sm font-bold text-[#171B20] transition-colors hover:bg-[#d8bb4d] whitespace-nowrap"
+                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#E4C85D] px-4 py-2.5 sm:px-5 sm:py-3 lg:px-6 lg:py-3.5 text-xs sm:text-sm font-bold text-[#171B20] transition-colors hover:bg-[#d8bb4d] whitespace-nowrap"
                 >
                   <span>{t.hero.primaryCta}</span>
                   <ArrowRight
@@ -238,7 +238,7 @@ export function HomeClient() {
                 <button
                   type="button"
                   onClick={() => openQuoteModal()}
-                  className="inline-flex items-center justify-center gap-1.5 rounded-md lg:rounded-none border border-white/60 bg-white/10 backdrop-blur-sm lg:backdrop-blur-none lg:bg-transparent lg:border-0 lg:border-b-2 lg:border-[#E4C85D] px-5 py-3 lg:px-0 lg:py-2 text-xs sm:text-sm font-bold text-white lg:text-[#171B20] transition-colors hover:bg-white/20 lg:hover:bg-transparent lg:hover:text-[#b5972a] cursor-pointer whitespace-nowrap"
+                  className="inline-flex items-center justify-center gap-1.5 rounded-md lg:rounded-none border border-white/60 bg-white/10 backdrop-blur-sm lg:backdrop-blur-none lg:bg-transparent lg:border-0 lg:border-b-2 lg:border-[#E4C85D] px-4 py-2.5 sm:px-5 sm:py-3 lg:px-0 lg:py-2 text-xs sm:text-sm font-bold text-white lg:text-[#171B20] transition-colors hover:bg-white/20 lg:hover:bg-transparent lg:hover:text-[#b5972a] cursor-pointer whitespace-nowrap"
                 >
                   <span>{t.hero.secondaryCta}</span>
                   <ArrowUpRight className="hidden lg:inline-block h-4 w-4 shrink-0" />

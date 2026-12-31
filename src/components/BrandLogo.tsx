@@ -13,7 +13,7 @@ export function BrandLogo({
   const subColor = variant === "dark" ? "text-[#90959D]" : "text-[#646B75]";
 
   return (
-    <div className="inline-flex items-center gap-2 sm:gap-3 select-none min-w-0" dir="ltr">
+    <div className="flex items-center gap-1.5 sm:gap-3 select-none min-w-0" dir="ltr">
       {/* Original Maealim Al-Mudun emblem from company profile */}
       <svg
         width="44"
@@ -22,7 +22,7 @@ export function BrandLogo({
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
-        className="h-8 w-8 sm:h-11 sm:w-11 shrink-0"
+        className="h-7 w-7 sm:h-11 sm:w-11 shrink-0"
       >
         {/* Golden architectural square frame */}
         <path
@@ -43,12 +43,12 @@ export function BrandLogo({
       {!compact && (
         <div className="flex flex-col leading-tight text-left min-w-0">
           <span
-            className={`text-[11px] sm:text-[15px] font-bold tracking-tight truncate ${titleColor}`}
+            className={`text-[10px] sm:text-[15px] font-bold tracking-tight truncate ${titleColor}`}
           >
             مؤسسة معالم المدن للنقليات
           </span>
           <span
-            className={`text-[8.5px] sm:text-xs font-semibold tracking-wide uppercase truncate ${subColor}`}
+            className={`text-[7.5px] sm:text-xs font-semibold tracking-wide uppercase truncate ${subColor}`}
           >
             Maealim Al-Mudun For Transportation
           </span>
